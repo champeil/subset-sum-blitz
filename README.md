@@ -1,5 +1,7 @@
 # Subset Sum Blitz — exact 64-instance solver
 
+![Subset Sum Blitz](docs/intro.png)
+
 Reusable exact subset-sum solver in one Python file (standard library
 only), built to the make.fun "Subset Sum Blitz: Exact 64-Instance
 Solver, Least CPU" brief. Built and verified locally for reuse; not
